@@ -1,7 +1,4 @@
-# CH 0-0: ROSKY2 - setup operating environment with Jetson Nano Developer 4G kit
 This file will tell you how to setup the Project "ROSKY2" with Jetson nano developer kit.
-
-
 
 ## Hardware you need to prepare before writing image
 To prepare your microSD card, you’ll need a computer with Internet connection and the ability to read and write SD cards, either via a built-in SD card slot or adapter. Notice space of the MicroSD card need **bigger than 32 GB**.
