@@ -23,7 +23,6 @@ This project is about how to use ROS2 to control [ROSKY2](https://www.icshop.com
   - Python: 
     - 3.8.10 with Jetson Nano 4G Developer Kit.
     - 3.6.9 with reComputer-J1010
-  - Source code: [kjoelovelife/ROSKY2](https://github.com/kjoelovelife/ROSKY2) 
 
 ## Developer
 
