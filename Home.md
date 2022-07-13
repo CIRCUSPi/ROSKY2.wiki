@@ -1,3 +1,5 @@
+![LICENSE](https://img.shields.io/badge/license-Apache%202.0-blue)
+![Version](https://img.shields.io/badge/version-v1.1.0-succcess)
 This project is about how to use ROS2 to control [ROSKY2](https://www.icshop.com.tw/product-page.php?28182)
 
 ![ROSKY2](https://i.imgur.com/WU13drn.jpg)
@@ -27,7 +29,7 @@ This project is about how to use ROS2 to control [ROSKY2](https://www.icshop.com
 
 ## Developer
 
-- Wei-Chih Lin(weichih.lin@protonmail.com)
+- Wei-Chih Lin(joe@icshop.com.tw)
 
 ## How to use
 Suggest visiting in order:
@@ -52,7 +54,8 @@ Suggest visiting in order:
 > More information can visit 0_setup_environment.md and 1_wall_follower.md in readme_resourse. 
 
 ## License and Disclaimer
-Copyright (c) 2021 Wei-Chih Lin(weichih.lin@protonmail.com)
+CIRCUSPi ROSKY2
+Copyright 2022, Wei-Chih Lin <joe@icshop.com.tw>
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
