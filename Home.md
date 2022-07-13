@@ -25,7 +25,6 @@ This project is about how to use ROS2 to control [ROSKY2](https://www.icshop.com
   - Python: 
     - 3.8.10 with Jetson Nano 4G Developer Kit.
     - 3.6.9 with reComputer-J1010
-  - Source code: [kjoelovelife/ROSKY2](https://github.com/kjoelovelife/ROSKY2) 
 
 ## Developer
 
@@ -36,11 +35,11 @@ Suggest visiting in order:
 
 | Example Name | Description  |
 | ------------ | -------------|
-| [CH 0.0: ROSKY2 - setup environment with Jetson Nano 4G Developer Kit](readme_resource/0_0_setup_environment_with_jetson_nano.md) | if you use **Jetson nano 4G Developer Kit**, please use this to setup the operating environment. |
-| [CH 0.1: ROSKY2 - setup environment with reComputer](readme_resource/0_1_setup_environment_with_recomputer.md)  |  if you use **reComputer-J1010**, please use this to setup the operating environment. |
-| [CH 1: ROSKY2 - remotely log in](readme_resource/1_remotely_log_in.md) | Use NoMachine in the host machine to log in remotely|
-| [CH 2: ROSKY2 - keyboard teleop](readme_resource/2_keyboard_teleop.md)         |  Keyboard teleop  |
-| [CH 3: wall_follower](readme_resource/3_wall_follower.md)| ROSKY2 can go along with the wall  |
+| [CH 0.0: ROSKY2 - setup environment with Jetson Nano 4G Developer Kit](https://github.com/CIRCUSPi/ROSKY2/wiki/CH-0-0:-ROSKY2---setup-operating-environment-with-Jetson-Nano-Developer-4G-kit) | if you use **Jetson nano 4G Developer Kit**, please use this to setup the operating environment. |
+| [CH 0.1: ROSKY2 - setup environment with reComputer](https://github.com/CIRCUSPi/ROSKY2/wiki/CH-0-1:-Setup-operating-environment-for-ROSKY2-with-recomputer-J1010)  |  if you use **reComputer-J1010**, please use this to setup the operating environment. |
+| [CH 1: ROSKY2 - remotely log in](https://github.com/CIRCUSPi/ROSKY2/wiki/CH-1:-ROSKY2---remotely-log-in) | Use NoMachine in the host machine to log in remotely|
+| [CH 2: ROSKY2 - keyboard teleop](https://github.com/CIRCUSPi/ROSKY2/wiki/CH-2:-ROSKY2---Keyboard-teleop)         |  Keyboard teleop  |
+| [CH 3: wall_follower](https://github.com/CIRCUSPi/ROSKY2/wiki/CH3:-ROS2-example-for-ROSKY2---wall-follower)| ROSKY2 can go along with the wall  |
 | CH4: rosky2_slam | to be continued ...  |
 | CH5: rosky2_nav  | to be continued ...  |
 
@@ -56,6 +55,7 @@ Suggest visiting in order:
 ## License and Disclaimer
 CIRCUSPi ROSKY2
 Copyright 2022, Wei-Chih Lin <joe@icshop.com.tw>
+
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.

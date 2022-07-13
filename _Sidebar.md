@@ -12,7 +12,7 @@
 
 * [CH 2: ROSKY2 Keyboard teleop](https://github.com/CIRCUSPi/ROSKY2/wiki/CH-2:-ROSKY2---Keyboard-teleop)
 
-* [CH3: ROS2 example for ROSKY2 wall follower](https://github.com/CIRCUSPi/ROSKY2/wiki/CH3:-ROS2-example-for-ROSKY2---wall-follower)
+* [CH 3: ROS2 example for ROSKY2 wall follower](https://github.com/CIRCUSPi/ROSKY2/wiki/CH3:-ROS2-example-for-ROSKY2---wall-follower)
 
 
 

@@ -57,15 +57,9 @@ And if everything is fine, you can see the information include how far ROSKY2 go
 
 Please visit it to wacth the full operating video: [ROSKY2 and wall_follower](https://youtu.be/GTSCI3VpJeo)
 
-## More detail you may want to know
+## Next
 
-
-| Name                        | Description        |
-| --------------------------- | ------------------ |
-| [1. ROS2 and Topic]()       | to be continued... |
-| [2. ROS2 and Service]()     | to be continued... |
-| [3. ROS2 and Action]()      | to be continued... |
-| [4. ROS2 and Interface]()   | to be continued... |
+Please wait for new function :)
 
 
 
