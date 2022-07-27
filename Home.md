@@ -40,7 +40,7 @@ Suggest visiting in order:
 | [CH 0.1: ROSKY2 - setup environment with reComputer](https://github.com/CIRCUSPi/ROSKY2/wiki/CH-0-1:-Setup-operating-environment-for-ROSKY2-with-recomputer-J1010)  |  if you use **reComputer-J1010**, please use this to setup the operating environment. |
 | [CH 1: ROSKY2 - remotely log in](https://github.com/CIRCUSPi/ROSKY2/wiki/CH-1:-ROSKY2---remotely-log-in) | Use NoMachine in the host machine to log in remotely|
 | [CH 2: ROSKY2 - keyboard teleop](https://github.com/CIRCUSPi/ROSKY2/wiki/CH-2:-ROSKY2---Keyboard-teleop)         |  Keyboard teleop  |
-| [CH 3: ROSKY2 - detect distance with lidar](https://github.com/CIRCUSPi/ROSKY2/wiki/CH-3:-ROSKY2---Detect-distance-with-lidar)|Use lidar to detect distance of specific direction|
+| [CH 3: ROSKY2 - detect distance with lidar](https://github.com/CIRCUSPi/ROSKY2/wiki/CH-3:-ROSKY2-detect-distance-with-lidar)|Use lidar to detect distance of specific direction|
 | [CH 4: wall_follower](https://github.com/CIRCUSPi/ROSKY2/wiki/CH-4:-ROS2-example-for-ROSKY2---wall-follower)| ROSKY2 can go along with the wall  |
 | CH 5: rosky2_slam | to be continued ...  |
 | CH 6: rosky2_nav  | to be continued ...  |
