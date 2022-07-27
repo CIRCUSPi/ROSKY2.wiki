@@ -12,7 +12,9 @@
 
 * [CH 2: ROSKY2 Keyboard teleop](https://github.com/CIRCUSPi/ROSKY2/wiki/CH-2:-ROSKY2---Keyboard-teleop)
 
-* [CH 3: ROS2 example for ROSKY2 wall follower](https://github.com/CIRCUSPi/ROSKY2/wiki/CH3:-ROS2-example-for-ROSKY2---wall-follower)
+* [CH 3: ROSKY2 - detect distance with lidar](https://github.com/CIRCUSPi/ROSKY2/wiki/CH-3:-ROSKY2---Detect-distance-with-lidar)
+
+* [CH 4: ROS2 example for ROSKY2 wall follower](https://github.com/CIRCUSPi/ROSKY2/wiki/CH-4:-ROS2-example-for-ROSKY2---wall-follower)
 
 
 
