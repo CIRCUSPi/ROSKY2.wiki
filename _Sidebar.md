@@ -16,5 +16,7 @@
 
 * [CH 4: ROS2 example for ROSKY2 wall follower](https://github.com/CIRCUSPi/ROSKY2/wiki/CH-4:-ROS2-example-for-ROSKY2---wall-follower)
 
+* [Ch 5: ROSKY2 - SLAM and Gmapping](https://github.com/CIRCUSPi/ROSKY2/wiki/Ch-5:-ROSKY2---SLAM-and-Gmapping)
+
 
 
