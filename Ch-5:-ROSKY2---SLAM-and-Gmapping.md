@@ -3,6 +3,10 @@ In this note, user will use package ["slam_gmapping"](https://github.com/Adlink-
 ## Hardware user have to prepare before doing...
 
 1. [ROSKY2](https://www.icshop.com.tw/product-page.php?28598)
+
+> **Note**
+> Navigation2 just can be used on Ubuntu 20.04
+
 2. A host machine with the operating system is Window 10(above) or Ubuntu.
 
 ---
